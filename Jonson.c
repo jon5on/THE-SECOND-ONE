@@ -1,7 +1,6 @@
 #include <stdio.h>
-#include <conio.h>
-int main()
-{
-    printf("hello Jonson ");
+
+int main(void) {
+    printf("Hello\n");
     return 0;
 }
